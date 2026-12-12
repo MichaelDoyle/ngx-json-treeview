@@ -68,7 +68,7 @@
     "jsdom": "^31.0.1",
     "lint-staged": "^17.7.0",
     "ng-packagr": "^22.2.6",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "prettier-plugin-css-order": "^2.2.0",
     "prettier-plugin-organize-imports": "^4.3.0",
     "simple-git-hooks": "^2.14.0",
